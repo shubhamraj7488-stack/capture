@@ -2,7 +2,7 @@
 
 A one-page demo website for Capture, a photography and videography studio in Patna covering weddings, pre-wedding shoots, birthdays, corporate events and portfolio shoots.
 
-**Live demo:** https://claude.ai/artifact/TD3CvEM92m78ShRrbq8dWK
+**Live site:** https://shubhamraj7488-stack.github.io/capture/
 
 ## Highlights
 
